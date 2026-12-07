@@ -1,0 +1,96 @@
+/* Colours, fonts and Bootstrap theme variables: Bootstrap reads these, so they re-colour the whole site */
+:root {
+  --cream: #FDF3EE;
+  --band: #F8E3DA;
+  --card: #FFFFFF;
+  --rose: #A5524F;
+  --rose-dark: #843F3D;
+  --ink: #3A3A3A;
+  --muted: #5E5A58;
+  --line: #EBD3CA;
+  --bs-body-bg: var(--cream);
+  --bs-body-bg-rgb: 253, 243, 238;
+  --bs-body-color: var(--ink);
+  --bs-body-color-rgb: 58, 58, 58;
+  --bs-body-font-family: "Nunito Sans", Arial, sans-serif;
+  --bs-body-font-size: 1.0625rem;
+  --bs-heading-color: var(--ink);
+  --bs-link-color-rgb: 165, 82, 79;
+  --bs-link-hover-color-rgb: 132, 63, 61;
+  --bs-border-color: var(--line);
+}
+
+/* Headings and links: serif headings, visible keyboard outline */
+h1, h2, h3, .h3, .h4, .display-3, .navbar-brand, .fact strong { font-family: "Cormorant Garamond", Georgia, serif; overflow-wrap: anywhere; }
+h1, .display-3, h2 { font-weight: 700; }
+h2 { font-size: 2.25rem; }
+a:focus-visible, .btn:focus-visible, .stepper button:focus-visible { outline: 3px solid var(--rose); outline-offset: 3px; }
+.measure { max-width: 65ch; }
+.note, .card p { color: var(--muted); }
+
+/* Top announcement bar (#topbar) and navigation bar (#nav) */
+#topbar { background: var(--rose-dark); color: var(--cream); font-size: 0.9375rem; }
+.navbar { --bs-navbar-brand-color: var(--ink); --bs-navbar-brand-hover-color: var(--rose); background: var(--cream); border-bottom: 1px solid var(--line); }
+.navbar-brand { display: flex; align-items: center; gap: 8px; font-size: 1.5rem; font-weight: 700; }
+.navbar-brand img { object-fit: cover; }
+.navbar-nav { --bs-nav-link-color: var(--muted); --bs-nav-link-hover-color: var(--rose); }
+.navbar .nav-link { display: flex; align-items: center; min-height: 44px; }
+.navbar .nav-link[aria-current="page"] { color: var(--rose); text-decoration: underline; }
+.navbar-toggler { min-width: 44px; min-height: 44px; border-color: var(--line); }
+
+/* Buttons: filled rose for the main action, outlined for the second action */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; font-weight: 600; }
+.btn-sm { min-height: 44px; padding: 0 16px; font-size: 1rem; }
+.btn-brand { --bs-btn-color: var(--cream); --bs-btn-bg: var(--rose); --bs-btn-border-color: var(--rose); --bs-btn-hover-color: var(--cream); --bs-btn-hover-bg: var(--rose-dark); --bs-btn-hover-border-color: var(--rose-dark); --bs-btn-active-color: var(--cream); --bs-btn-active-bg: var(--rose-dark); --bs-btn-active-border-color: var(--rose-dark); --bs-btn-disabled-bg: var(--muted); --bs-btn-disabled-border-color: var(--muted); --bs-btn-disabled-color: var(--cream); }
+.btn-brand-outline { --bs-btn-color: var(--rose); --bs-btn-border-color: var(--rose); --bs-btn-hover-color: var(--rose-dark); --bs-btn-hover-bg: var(--band); --bs-btn-hover-border-color: var(--rose-dark); --bs-btn-active-color: var(--rose-dark); --bs-btn-active-bg: var(--band); --bs-btn-active-border-color: var(--rose-dark); }
+.btn-link { --bs-btn-color: var(--rose); --bs-btn-hover-color: var(--rose-dark); }
+
+/* Hero (.hero): blush band with a location label, the logo and three facts */
+.hero { background: var(--band); border-bottom: 1px solid var(--line); }
+.pill { display: inline-block; padding: 4px 16px; border: 1px solid var(--rose); border-radius: 999px; color: var(--rose-dark); font-weight: 600; font-size: 0.9375rem; }
+.tagline { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.75rem; color: var(--muted); }
+.hero-logo { max-width: 320px; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--line); }
+.fact { border-top: 1px solid var(--rose); padding-top: 16px; }
+.fact strong { display: block; font-size: 1.5rem; }
+.fact p { margin: 0; color: var(--muted); }
+
+/* Sections, cards and steps: white cards with a thin outline, blush bands between sections */
+.section { border-top: 1px solid var(--line); }
+.band { background: var(--band); }
+.card { --bs-card-bg: var(--card); --bs-card-border-color: var(--line); --bs-card-border-radius: 12px; }
+.step { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin-bottom: 8px; border-radius: 50%; background: var(--rose); color: var(--cream); font-weight: 700; }
+.accordion { --bs-accordion-bg: var(--card); --bs-accordion-border-color: var(--line); --bs-accordion-btn-color: var(--ink); --bs-accordion-active-bg: var(--band); --bs-accordion-active-color: var(--ink); --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(165, 82, 79, 0.25); }
+.list-group { --bs-list-group-bg: transparent; --bs-list-group-border-color: var(--line); --bs-list-group-color: var(--ink); }
+.menu-photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); }
+.amount { font-family: "Cormorant Garamond", Georgia, serif; font-size: 2rem; font-weight: 700; color: var(--ink) !important; }
+
+/* Bill (#enquiry): receipt-style rows, steppers and a dashed line above the total */
+#bill { list-style: none; margin: 0; padding: 0; }
+.bill-row { border-bottom: 1px solid var(--line); }
+.stepper { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.stepper button { min-width: 44px; min-height: 44px; border: 0; background: var(--cream); color: var(--rose); font-size: 1.25rem; }
+.stepper button:hover { background: var(--band); }
+.stepper span { min-width: 36px; text-align: center; font-weight: 600; }
+.amount-col { min-width: 84px; font-variant-numeric: tabular-nums; }
+.bill-total { margin-top: 16px; padding-top: 16px; border-top: 2px dashed var(--line); font-size: 1.25rem; }
+
+/* Form fields use the cream background and a rose focus ring */
+.form-control, .form-select { min-height: 44px; background-color: var(--cream); border-color: var(--line); color: var(--ink); }
+.form-control:focus, .form-select:focus { border-color: var(--rose); box-shadow: 0 0 0 0.25rem rgba(165, 82, 79, 0.25); }
+
+/* Footer (#footer) */
+#footer { background: var(--band); border-top: 1px solid var(--line); color: var(--muted); }
+#footer ul { list-style: none; margin: 0; padding: 0; }
+#footer a { display: inline-block; padding: 8px 0; color: var(--ink); }
+#footer h2 { font-size: 1.5rem; }
+
+/* Small screens: one rule for screens narrower than 700px (Bootstrap's grid and menu button do the rest) */
+@media (max-width: 700px) {
+  .display-3 { font-size: 2.75rem; }
+  .section { padding-top: 40px !important; padding-bottom: 40px !important; }
+}
+
+/* Reduced motion: turns off colour fades for people who ask for less movement */
+@media (prefers-reduced-motion: reduce) {
+  a, .btn, .toast { transition: none; }
+}
